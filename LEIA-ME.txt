@@ -1,15 +1,15 @@
-SITE — LEGIANE FARIAS | ADVOCACIA
+ZARA ENGENHARIA — SITE
 
-Como publicar:
+Conteúdo:
+- index.html: página principal responsiva
+- assets/logo-zara.webp: logo enviada pelo cliente
+
+Como visualizar:
 1. Extraia o arquivo ZIP.
-2. Envie o conteúdo da pasta (index.html, style.css, script.js e assets/) para public_html na hospedagem.
-3. Abra o domínio para conferir.
+2. Abra a pasta e dê dois cliques em index.html.
 
-Personalizações recomendadas antes de publicar:
-- Confirmar número de inscrição na OAB e incluir se desejar.
-- Confirmar áreas específicas de atuação para substituir os textos genéricos da seção Atuação.
-- Confirmar cidade/endereço de atendimento, se quiser exibir.
-- Revisar o conteúdo e a identidade visual com a profissional.
+Publicação:
+Envie o conteúdo da pasta para a pasta public_html da hospedagem (por exemplo, Hostinger).
+Mantenha a pasta assets junto do index.html para a logo aparecer corretamente.
 
-O site usa as duas fotografias fornecidas nesta conversa.
-Os botões de WhatsApp e Instagram já estão vinculados aos contatos informados.
+Os botões de contato direcionam para o WhatsApp informado e o Instagram oficial informado.
